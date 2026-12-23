@@ -1,0 +1,847 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>魔丽舞社官网入口_魔丽舞社官网在线预约_魔丽舞社课程与门店指南</title>
+<meta name="description" content="魔丽舞社官网入口，提供课程体系、门店分布、导师团队、在线预约与会员权益，一站式了解魔丽舞社并快速进入官方报名通道。">
+<meta name="keywords" content="魔丽舞社官网入口,魔丽舞社官网,魔丽舞社课程,魔丽舞社门店">
+<link rel="canonical" href="https://www.moliwushe.example/">
+<meta property="og:title" content="魔丽舞社官网入口_魔丽舞社官网在线预约_魔丽舞社课程与门店指南">
+<meta property="og:description" content="魔丽舞社官网入口，课程体系、门店分布、导师团队、在线预约与会员权益一站掌握。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "name": "魔丽舞社",
+      "url": "https://www.moliwushe.example/",
+      "description": "魔丽舞社是一家专注爵士、流行舞与形体训练的舞蹈培训机构，提供官网课程预约与门店查询服务。",
+      "areaServed": "中国",
+      "sameAs": ["https://www.moliwushe.example/"]
+    },
+    {
+      "@type": "WebSite",
+      "name": "魔丽舞社官网入口",
+      "url": "https://www.moliwushe.example/",
+      "inLanguage": "zh-CN"
+    }
+  ]
+}
+</script>
+<style>
+  :root{
+    --primary:#7b2ff7;
+    --primary-dark:#5a1fbf;
+    --accent:#ff5c8a;
+    --ink:#1d1b2e;
+    --ink-soft:#4a4763;
+    --line:#e6e3f3;
+    --bg:#f7f6fc;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 28px rgba(60,30,120,.10);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:clamp(15px,.9rem + .3vw,17px);
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--primary-dark);text-decoration:none;}
+  a:hover,a:focus{text-decoration:underline;}
+  ul{margin:0;padding:0;list-style:none;}
+  .container{width:min(1160px,92vw);margin:0 auto;}
+  .skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99;}
+  .skip:focus{left:.5rem;top:.5rem;}
+
+  /* Header */
+  header.site-header{
+    position:sticky;top:0;z-index:50;
+    background:rgba(247,246,252,.92);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0;}
+  .logo{
+    display:flex;align-items:center;gap:.55rem;
+    font-weight:800;font-size:1.15rem;letter-spacing:.02em;color:var(--ink);
+  }
+  .logo:hover{text-decoration:none;}
+  .logo-mark{
+    width:2.2rem;height:2.2rem;border-radius:50%;
+    background:linear-gradient(135deg,var(--primary),var(--accent));
+    display:grid;place-items:center;color:#fff;font-size:1rem;font-weight:700;
+  }
+  nav.main-nav{display:flex;align-items:center;gap:.2rem;flex-wrap:wrap;}
+  nav.main-nav a{
+    color:var(--ink-soft);padding:.45rem .8rem;border-radius:999px;
+    font-size:.95rem;font-weight:500;transition:background .2s,color .2s;
+  }
+  nav.main-nav a:hover,nav.main-nav a:focus{background:#efeaff;color:var(--primary-dark);text-decoration:none;}
+  .nav-cta{
+    background:var(--primary);color:#fff !important;padding:.5rem 1.1rem;border-radius:999px;
+    font-weight:600;transition:background .2s,transform .2s;
+  }
+  .nav-cta:hover{background:var(--primary-dark);transform:translateY(-1px);text-decoration:none;}
+  .nav-toggle{
+    display:none;background:none;border:1px solid var(--line);border-radius:10px;
+    width:2.6rem;height:2.6rem;cursor:pointer;color:var(--ink);
+  }
+  .nav-toggle span{display:block;width:1.1rem;height:2px;background:currentColor;margin:3px auto;border-radius:2px;}
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:radial-gradient(1200px 500px at 80% -10%,#e9ddff 0%,transparent 60%),
+               radial-gradient(800px 400px at 0% 110%,#ffe1ea 0%,transparent 60%),
+               linear-gradient(180deg,#fbfaff,#f2effc);
+    padding:clamp(3rem,8vw,6rem) 0 clamp(2.5rem,6vw,4.5rem);
+  }
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3.5rem);align-items:center;}
+  .hero h1{
+    font-size:clamp(1.9rem,1.2rem + 2.6vw,3.1rem);
+    line-height:1.25;margin:.6rem 0 1rem;font-weight:800;letter-spacing:-.01em;
+  }
+  .hero h1 em{font-style:normal;color:var(--primary);}
+  .eyebrow{
+    display:inline-block;font-size:.82rem;font-weight:700;letter-spacing:.14em;
+    color:var(--primary-dark);background:#ece3ff;padding:.3rem .85rem;border-radius:999px;
+  }
+  .hero p.lead{color:var(--ink-soft);font-size:1.05rem;margin:0 0 1.6rem;max-width:34em;}
+  .hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.6rem;}
+  .btn{
+    display:inline-flex;align-items:center;gap:.4rem;border:none;cursor:pointer;
+    padding:.8rem 1.5rem;border-radius:999px;font-size:.98rem;font-weight:700;font-family:inherit;
+    transition:transform .2s,box-shadow .2s,background .2s;text-decoration:none;
+  }
+  .btn-primary{background:linear-gradient(135deg,var(--primary),#9b5bff);color:#fff;box-shadow:0 8px 22px rgba(123,47,247,.32);}
+  .btn-primary:hover{transform:translateY(-2px);text-decoration:none;}
+  .btn-ghost{background:#fff;color:var(--primary-dark);border:1px solid var(--line);}
+  .btn-ghost:hover{border-color:var(--primary);transform:translateY(-2px);text-decoration:none;}
+  .stats{display:flex;gap:clamp(1rem,3vw,2.5rem);flex-wrap:wrap;}
+  .stat b{display:block;font-size:1.6rem;color:var(--primary-dark);line-height:1.2;}
+  .stat span{font-size:.85rem;color:var(--ink-soft);}
+  .hero-art{
+    border-radius:22px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);
+    background:#fff;
+  }
+  .hero-art img{width:100%;height:auto;}
+
+  /* Sections */
+  section{padding:clamp(2.6rem,6vw,4.5rem) 0;}
+  .section-head{max-width:46rem;margin-bottom:2rem;}
+  .section-head h2{
+    font-size:clamp(1.4rem,1rem + 1.5vw,2.1rem);margin:.4rem 0 .7rem;font-weight:800;letter-spacing:-.01em;
+  }
+  .section-head p{color:var(--ink-soft);margin:0;}
+  .alt-bg{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line);}
+
+  /* Cards grid */
+  .grid{display:grid;gap:1.2rem;}
+  .grid-3{grid-template-columns:repeat(3,1fr);}
+  .grid-2{grid-template-columns:repeat(2,1fr);}
+  .grid-4{grid-template-columns:repeat(4,1fr);}
+  .card{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding:1.4rem;box-shadow:0 2px 10px rgba(60,30,120,.05);
+    transition:transform .25s ease,box-shadow .25s ease,border-color .25s;
+  }
+  .card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#d6c7ff;}
+  .card h3{font-size:1.08rem;margin:.4rem 0 .6rem;font-weight:700;}
+  .card p{margin:0;color:var(--ink-soft);font-size:.95rem;}
+  .card .tag{
+    display:inline-block;font-size:.74rem;font-weight:700;letter-spacing:.08em;
+    color:var(--primary-dark);background:#efe9ff;padding:.2rem .6rem;border-radius:999px;
+  }
+  .card .icon{
+    width:2.6rem;height:2.6rem;border-radius:12px;display:grid;place-items:center;
+    background:linear-gradient(135deg,#efe9ff,#ffe7ef);color:var(--primary-dark);font-size:1.2rem;
+  }
+  .card .icon-photo img{border-radius:12px;aspect-ratio:16/10;object-fit:cover;}
+
+  /* Course filter */
+  .filters{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+  .chip{
+    border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+    padding:.45rem 1rem;border-radius:999px;font-size:.9rem;font-weight:600;cursor:pointer;font-family:inherit;
+    transition:background .2s,color .2s,border-color .2s;
+  }
+  .chip:hover{border-color:var(--primary);color:var(--primary-dark);}
+  .chip[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);color:#fff;}
+  .course-card .meta{display:flex;gap:.8rem;flex-wrap:wrap;font-size:.82rem;color:#6a6785;margin-top:.9rem;padding-top:.8rem;border-top:1px dashed var(--line);}
+  .course-card .meta span{display:inline-flex;align-items:center;gap:.3rem;}
+  .course-card .actions{display:flex;gap:.5rem;margin-top:1rem;}
+  .mini-btn{
+    border:1px solid var(--line);background:#fff;border-radius:999px;padding:.35rem .8rem;
+    font-size:.82rem;font-weight:600;cursor:pointer;font-family:inherit;color:var(--ink-soft);
+    transition:all .2s;
+  }
+  .mini-btn:hover{border-color:var(--primary);color:var(--primary-dark);}
+  .mini-btn[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff;}
+  .mini-btn.like[aria-pressed="true"]{background:var(--primary);border-color:var(--primary);}
+  .empty-note{
+    display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:12px;
+    color:var(--ink-soft);text-align:center;background:#fff;
+  }
+
+  /* Search */
+  .search-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.4rem;}
+  .search-bar input{
+    flex:1 1 260px;padding:.7rem 1rem;border-radius:999px;border:1px solid var(--line);
+    font-size:.95rem;font-family:inherit;background:#fff;color:var(--ink);
+  }
+  .search-bar input:focus{outline:2px solid var(--primary);outline-offset:1px;border-color:transparent;}
+
+  /* Timeline */
+  .timeline{border-left:2px solid var(--line);padding-left:1.4rem;display:grid;gap:1.3rem;}
+  .timeline-item{position:relative;}
+  .timeline-item::before{
+    content:"";position:absolute;left:-1.75rem;top:.45rem;width:.75rem;height:.75rem;
+    border-radius:50%;background:var(--primary);box-shadow:0 0 0 4px #efe9ff;
+  }
+  .timeline-item h3{margin:0 0 .25rem;font-size:1rem;}
+  .timeline-item time{font-size:.8rem;color:var(--primary-dark);font-weight:700;letter-spacing:.05em;}
+  .timeline-item p{margin:.3rem 0 0;color:var(--ink-soft);font-size:.94rem;}
+
+  /* FAQ */
+  .faq-list{display:grid;gap:.8rem;}
+  details.faq{
+    background:#fff;border:1px solid var(--line);border-radius:14px;padding:0 1.1rem;
+    transition:border-color .2s,box-shadow .2s;
+  }
+  details.faq[open]{border-color:#d6c7ff;box-shadow:var(--shadow);}
+  details.faq summary{
+    cursor:pointer;list-style:none;padding:1rem 0;font-weight:700;font-size:1rem;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;
+  }
+  details.faq summary::-webkit-details-marker{display:none;}
+  details.faq summary::after{content:"＋";color:var(--primary);font-weight:700;}
+  details.faq[open] summary::after{content:"－";}
+  details.faq .faq-body{color:var(--ink-soft);font-size:.95rem;padding:0 0 1.1rem;border-top:1px dashed var(--line);padding-top:.9rem;}
+
+  /* Coach strip */
+  .coach-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+  .coach{
+    background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+    transition:transform .25s,box-shadow .25s;
+  }
+  .coach:hover{transform:translateY(-5px);box-shadow:var(--shadow);}
+  .coach img{aspect-ratio:4/5;object-fit:cover;width:100%;}
+  .coach-info{padding:.9rem 1rem 1.1rem;}
+  .coach-info h3{margin:0 0 .2rem;font-size:1rem;}
+  .coach-info p{margin:0;font-size:.86rem;color:var(--ink-soft);}
+
+  /* CTA band */
+  .cta-band{
+    background:linear-gradient(135deg,#2a1246,#5a1fbf 55%,#7b2ff7);
+    color:#fff;border-radius:22px;padding:clamp(1.8rem,5vw,3rem);
+    display:grid;grid-template-columns:1.2fr .8fr;gap:2rem;align-items:center;
+    box-shadow:0 18px 44px rgba(60,20,120,.28);
+  }
+  .cta-band h2{margin:.4rem 0 .8rem;font-size:clamp(1.3rem,1rem + 1.3vw,1.9rem);font-weight:800;}
+  .cta-band p{margin:0;color:#e7ddff;font-size:.96rem;}
+  .cta-form{display:grid;gap:.7rem;}
+  .cta-form input{
+    padding:.75rem 1rem;border-radius:12px;border:1px solid rgba(255,255,255,.35);
+    background:rgba(255,255,255,.12);color:#fff;font-size:.95rem;font-family:inherit;
+  }
+  .cta-form input::placeholder{color:#d9ccff;}
+  .cta-form input:focus{outline:2px solid #fff;outline-offset:1px;}
+  .cta-form button{
+    padding:.8rem 1rem;border-radius:12px;border:none;cursor:pointer;font-weight:700;
+    background:#ffd84d;color:#3a1d00;font-family:inherit;font-size:.95rem;transition:transform .2s,background .2s;
+  }
+  .cta-form button:hover{transform:translateY(-2px);background:#ffe176;}
+  .form-msg{font-size:.85rem;color:#ffe9a8;min-height:1.2em;}
+
+  /* Footer */
+  footer.site-footer{background:#1d1b2e;color:#c9c5e0;padding:3rem 0 1.6rem;margin-top:1rem;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+  footer h3{color:#fff;font-size:.98rem;margin:0 0 .9rem;}
+  footer p{font-size:.9rem;margin:0 0 .7rem;color:#b3aecf;}
+  footer a{color:#cfc9ec;font-size:.9rem;}
+  footer a:hover{color:#fff;}
+  footer li{margin-bottom:.5rem;}
+  .footer-bottom{
+    border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.2rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8f8aad;
+  }
+
+  /* Toast & back to top */
+  .toast{
+    position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+    background:#1d1b2e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.88rem;
+    opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:80;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translate(-50%,0);}
+  #backTop{
+    position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+    border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:70;
+  }
+  #backTop.show{opacity:1;pointer-events:auto;}
+  #backTop:hover{transform:translateY(-3px);}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .hero-grid{grid-template-columns:1fr;}
+    .grid-4{grid-template-columns:repeat(2,1fr);}
+    .grid-3{grid-template-columns:repeat(2,1fr);}
+    .coach-grid{grid-template-columns:repeat(2,1fr);}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+    .cta-band{grid-template-columns:1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;}
+    nav.main-nav{
+      position:absolute;left:0;right:0;top:100%;
+      background:#fff;flex-direction:column;align-items:stretch;gap:0;
+      border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+      max-height:0;overflow:hidden;transition:max-height .3s ease;
+    }
+    nav.main-nav.open{max-height:26rem;}
+    nav.main-nav a{padding:.85rem 1.2rem;border-radius:0;border-bottom:1px solid var(--line);}
+    .nav-cta{margin:.7rem 1.2rem;border-radius:999px;text-align:center;border-bottom:none;}
+    .grid-3,.grid-2,.grid-4{grid-template-columns:1fr;}
+    .footer-grid{grid-template-columns:1fr;}
+    .stats{gap:1.4rem;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{animation:none !important;transition:none !important;}
+    html{scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="魔丽舞社官网首页">
+      <span class="logo-mark" aria-hidden="true">魔</span>
+      <span>魔丽舞社</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav" aria-label="展开导航菜单">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <a href="#intro">品牌简介</a>
+      <a href="#courses">课程中心</a>
+      <a href="#coaches">导师团队</a>
+      <a href="#stores">门店分布</a>
+      <a href="#news">舞社动态</a>
+      <a href="#faq">常见问题</a>
+      <a class="nav-cta" href="#entry">官网入口</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">魔丽舞社官网入口</span>
+        <h1>找到正确的<em>魔丽舞社官网入口</em>，一站式完成课程查询与在线预约</h1>
+        <p class="lead">魔丽舞社专注爵士舞、流行舞、街舞与形体塑形训练，覆盖成人零基础、进阶提升、少儿启蒙与学员展演。通过魔丽舞社官网入口，你可以查看完整课程体系、比对门店课表、了解导师背景，并提交试听预约。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#courses">查看课程体系</a>
+          <a class="btn btn-ghost" href="#entry">进入预约通道</a>
+        </div>
+        <div class="stats">
+          <div class="stat"><b>26+</b><span>门在授课程</span></div>
+          <div class="stat"><b>38 位</b><span>在册导师</span></div>
+          <div class="stat"><b>12 城</b><span>直营与加盟门店</span></div>
+          <div class="stat"><b>4.8 分</b><span>学员综合满意度</span></div>
+        </div>
+      </div>
+      <div class="hero-art">
+        <img src="https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=1000&q=70" alt="魔丽舞社教室内导师带领学员进行爵士舞基础训练" width="1000" height="700" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="intro">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">品牌简介</span>
+        <h2>魔丽舞社：把舞蹈学习做成一件可持续的事</h2>
+        <p>从第一节课的节奏感建立，到舞台展演的完整呈现，魔丽舞社用分级课程、固定师资与阶段测评，帮助学员在可见的进步里保留对舞蹈的兴趣。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">♪</div>
+          <h3>分级课程体系</h3>
+          <p>零基础、进阶、专项三条主线，按节奏感、体能、动作完成度划分等级，避免学员在过难或过浅的班级里消耗热情。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">★</div>
+          <h3>固定导师负责</h3>
+          <p>每个班次配备主班导师与助教，课程期间不随意更换，学员的动作细节与练习计划能够被连续跟进。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">◎</div>
+          <h3>阶段测评与反馈</h3>
+          <p>每 8 课时安排一次小测评，输出动作完成度与体态改善建议，让进步有明确参照，而不是只靠感觉判断。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✦</div>
+          <h3>展演与舞段作品</h3>
+          <p>每季度组织一次内部展演或舞段拍摄，学员可以把学到的动作串成完整作品，获得真实舞台经验。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">≈</div>
+          <h3>灵活课时与补课</h3>
+          <p>支持跨校区协调补课，官方入口可查询剩余课时与可补课班级，减少因出差或加班导致的课程浪费。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">✓</div>
+          <h3>透明价格与合同</h3>
+          <p>课程价格、课时有效期与退转规则在官网入口明确公示，报名前可查阅完整条款，避免信息差。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="courses">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">课程中心</span>
+        <h2>按舞种与阶段筛选，快速定位适合你的班级</h2>
+        <p>使用下方筛选与搜索，查看魔丽舞社官网入口中在售的课程条目。点击收藏可以保留感兴趣的课，点赞数字会随你的操作实时变化。</p>
+      </div>
+      <div class="search-bar">
+        <input type="search" id="courseSearch" placeholder="搜索课程名称或关键词，例如：爵士、零基础、少儿" aria-label="搜索课程">
+        <button class="btn btn-primary" type="button" id="searchBtn">搜索</button>
+      </div>
+      <div class="filters" id="filters" role="group" aria-label="课程分类筛选">
+        <button class="chip" type="button" data-filter="all" aria-pressed="true">全部课程</button>
+        <button class="chip" type="button" data-filter="爵士" aria-pressed="false">爵士舞</button>
+        <button class="chip" type="button" data-filter="街舞" aria-pressed="false">街舞</button>
+        <button class="chip" type="button" data-filter="形体" aria-pressed="false">形体与古典</button>
+        <button class="chip" type="button" data-filter="少儿" aria-pressed="false">少儿启蒙</button>
+      </div>
+      <div class="grid grid-3" id="courseGrid">
+        <article class="card course-card" data-tags="爵士 成人 零基础">
+          <span class="tag">爵士舞</span>
+          <h3>爵士舞零基础入门班</h3>
+          <p>从身体分离、律动与基本步型开始，建立正确的发力习惯。适合完全没有舞蹈经验、希望系统入门的成人学员。</p>
+          <div class="meta"><span>周期：10 课时</span><span>班型：8-12 人</span><span>难度：入门</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <b>128</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card course-card" data-tags="爵士 成人 进阶">
+          <span class="tag">爵士舞</span>
+          <h3>爵士舞情感表达进阶班</h3>
+          <p>围绕乐句处理、身体延展与表情管理展开训练，学习把舞段跳得有层次，适合已完成入门课的学员。</p>
+          <div class="meta"><span>周期：12 课时</span><span>班型：6-10 人</span><span>难度：进阶</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <b>96</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card course-card" data-tags="街舞 成人 零基础">
+          <span class="tag">街舞</span>
+          <h3>Hip-Hop 节奏基础班</h3>
+          <p>以律动为核心，练习重心转换与上下身配合，帮助学员在不依赖记忆动作的前提下听懂音乐。</p>
+          <div class="meta"><span>周期：10 课时</span><span>班型：8-12 人</span><span>难度：入门</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <b>143</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card course-card" data-tags="街舞 成人 进阶">
+          <span class="tag">街舞</span>
+          <h3>Urban 编舞实战班</h3>
+          <p>每两周完成一支完整作品，重点训练队形理解与镜头表现，适合有基础并希望积累舞段作品的学员。</p>
+          <div class="meta"><span>周期：14 课时</span><span>班型：6-10 人</span><span>难度：进阶</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <b>87</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card course-card" data-tags="形体 古典 成人">
+          <span class="tag">形体与古典</span>
+          <h3>形体塑形基础班</h3>
+          <p>结合核心稳定、肩颈舒展与站姿训练，改善久坐带来的圆肩与塌腰，为舞蹈动作提供更稳的身体支撑。</p>
+          <div class="meta"><span>周期：8 课时</span><span>班型：10-15 人</span><span>难度：入门</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <b>112</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card course-card" data-tags="形体 古典 成人 进阶">
+          <span class="tag">形体与古典</span>
+          <h3>古典舞身韵体验班</h3>
+          <p>学习提沉、冲靠与云手等基础身韵元素，体验东方身体的圆润走位，适合舞蹈兴趣者与形体提升人群。</p>
+          <div class="meta"><span>周期：10 课时</span><span>班型：8-12 人</span><span>难度：入门+</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <b>74</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card course-card" data-tags="少儿 启蒙 爵士">
+          <span class="tag">少儿启蒙</span>
+          <h3>少儿爵士启蒙班</h3>
+          <p>面向 6 至 10 岁儿童，以游戏化节奏训练与简单组合为主，注重专注力与身体协调，不进行高强度力量训练。</p>
+          <div class="meta"><span>周期：12 课时</span><span>班型：8-10 人</span><span>难度：启蒙</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <b>131</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card course-card" data-tags="少儿 街舞">
+          <span class="tag">少儿启蒙</span>
+          <h3>少儿街舞基础班</h3>
+          <p>以律动与基本步为主，培养音乐感知和舞台自信，课程中安排小组展示环节，鼓励孩子表达自己。</p>
+          <div class="meta"><span>周期：12 课时</span><span>班型：8-10 人</span><span>难度：启蒙</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <b>105</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+        <article class="card course-card" data-tags="爵士 成人 小班 一对一">
+          <span class="tag">爵士舞</span>
+          <h3>个人舞段定制小班</h3>
+          <p>面向有明确目标的学员，可定制生日舞段、婚礼开场或面试展示，按个人风格调整动作难度与时长。</p>
+          <div class="meta"><span>周期：按需定制</span><span>班型：1-3 人</span><span>难度：弹性</span></div>
+          <div class="actions">
+            <button class="mini-btn like" type="button" aria-pressed="false">♡ 点赞 <b>68</b></button>
+            <button class="mini-btn fav" type="button" aria-pressed="false">☆ 收藏</button>
+          </div>
+        </article>
+      </div>
+      <p class="empty-note" id="emptyNote">没有找到匹配的课程，请尝试更换关键词或切换分类。</p>
+    </div>
+  </section>
+
+  <section id="coaches">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">导师团队</span>
+        <h2>熟悉不同学员节奏的导师，更懂得如何带领入门者</h2>
+        <p>魔丽舞社的导师团队以教学经验与沟通能力为核心筛选标准，多数导师同时具备舞台演出与系统教学经历。</p>
+      </div>
+      <div class="coach-grid">
+        <article class="coach">
+          <img src="https://images.unsplash.com/photo-1524594152303-9fd13543fe6e?auto=format&fit=crop&w=600&q=70" alt="魔丽舞社爵士舞主班导师在镜前示范动作" width="600" height="750" loading="lazy">
+          <div class="coach-info">
+            <h3>林知夏</h3>
+            <p>爵士舞教研负责人，擅长零基础教学与情感表达训练，累计带班 900 余课时。</p>
+          </div>
+        </article>
+        <article class="coach">
+          <img src="https://images.unsplash.com/photo-1547153760-18fc86324498?auto=format&fit=crop&w=600&q=70" alt="魔丽舞社街舞导师带领学员进行律动练习" width="600" height="750" loading="lazy">
+          <div class="coach-info">
+            <h3>程野</h3>
+            <p>Hip-Hop 与 Urban 编舞导师，注重音乐理解与重心控制，课堂节奏明快。</p>
+          </div>
+        </article>
+        <article class="coach">
+          <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=600&q=70" alt="魔丽舞社形体导师指导学员完成拉伸训练" width="600" height="750" loading="lazy">
+          <div class="coach-info">
+            <h3>苏晚</h3>
+            <p>形体与古典舞导师，专注体态改善与核心稳定训练，常为久坐人群设计入门方案。</p>
+          </div>
+        </article>
+        <article class="coach">
+          <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?auto=format&fit=crop&w=600&q=70" alt="魔丽舞社少儿启蒙导师与孩子进行节奏游戏" width="600" height="750" loading="lazy">
+          <div class="coach-info">
+            <h3>许诺</h3>
+            <p>少儿舞蹈启蒙导师，擅长用游戏化方式建立儿童对节奏与空间感的认知。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="stores">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">门店分布</span>
+        <h2>覆盖多个城市主要商圈，就近选择上课地点</h2>
+        <p>门店信息包含教室数量、可预约时段与交通提示，通过魔丽舞社官网入口可直接查询对应门店当周剩余名额。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="card">
+          <div class="icon-photo"><img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=70" alt="魔丽舞社城市中心店的舞蹈教室空间" width="800" height="500" loading="lazy"></div>
+          <h3>城市中心旗舰店</h3>
+          <p>配备 5 间标准舞蹈教室与 1 间形体训练室，晚间班次最密集，适合下班后就近上课。地铁站步行约 5 分钟可达。</p>
+        </article>
+        <article class="card">
+          <div class="icon-photo"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=800&q=70" alt="魔丽舞社商圈门店的学员训练场景" width="800" height="500" loading="lazy"></div>
+          <h3>商圈轻量门店</h3>
+          <p>以爵士与形体类小班为主，班型偏小、课程精炼，适合午间或周末短时训练，预约后可在官网入口查看候补状态。</p>
+        </article>
+        <article class="card">
+          <div class="icon-photo"><img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="魔丽舞社社区门店的晚间课程现场" width="800" height="500" loading="lazy"></div>
+          <h3>社区生活门店</h3>
+          <p>面向周边居民与亲子家庭，开设少儿启蒙与成人晚间班，课程时段安排更贴近日常作息。</p>
+        </article>
+        <article class="card">
+          <div class="icon-photo"><img src="https://images.unsplash.com/photo-1535525153412-5a42439a210d?auto=format&fit=crop&w=800&q=70" alt="魔丽舞社合作场馆的展演舞台布置" width="800" height="500" loading="lazy"></div>
+          <h3>合作展演场馆</h3>
+          <p>与本地小剧场和排练厅合作，用于季度展演与舞段拍摄，学员可优先报名参与公开排练。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="news">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">舞社动态</span>
+        <h2>课程更新、展演回顾与报名资讯</h2>
+        <p>魔丽舞社官网入口会同步发布近期排课调整与活动信息，以下为近期动态摘要。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2026-11-28">2026 年 11 月 28 日</time>
+          <h3>冬季爵士舞进阶班开放新班次</h3>
+          <p>针对已完成入门课程的学员，新增工作日晚间与周末上午两个班次，小班人数上限控制在 10 人以内。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-11-15">2026 年 11 月 15 日</time>
+          <h3>第四季度学员展演完成录制</h3>
+          <p>约 60 位学员参与展演，共呈现 14 支舞段作品，涵盖爵士、Urban 与少儿启蒙组别，完整视频已在官网入口开放观看。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10-30">2026 年 10 月 30 日</time>
+          <h3>形体塑形课程新增体态评估环节</h3>
+          <p>新一期形体塑形班在首课加入基础体态评估，帮助学员记录肩颈与骨盆位置变化，作为后续训练参照。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-10-12">2026 年 10 月 12 日</time>
+          <h3>官网入口预约系统升级</h3>
+          <p>更新后的预约系统支持查看候补队列与剩余课时，学员可在同一页面完成试听申请与课表确认。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="entry">
+    <div class="container">
+      <div class="cta-band">
+        <div>
+          <span class="eyebrow" style="background:rgba(255,255,255,.18);color:#fff;">官网入口</span>
+          <h2>预约试听，从正确的魔丽舞社官网入口开始</h2>
+          <p>提交手机号与意向舞种后，课程顾问会协助匹配适合的班次与门店。你也可以先浏览课程中心，收藏心仪课程后再进一步咨询。</p>
+        </div>
+        <form class="cta-form" id="entryForm" novalidate>
+          <label for="phone" class="skip">手机号</label>
+          <input type="tel" id="phone" name="phone" placeholder="请输入手机号" autocomplete="tel" required>
+          <label for="interest" class="skip">意向舞种</label>
+          <input type="text" id="interest" name="interest" placeholder="意向舞种，如：爵士舞零基础">
+          <button type="submit">提交预约申请</button>
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <section class="alt-bg" id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="eyebrow">常见问题</span>
+        <h2>关于魔丽舞社官网入口与课程报名的高频疑问</h2>
+        <p>点击问题即可展开答案，若仍有疑问，可在官网入口的在线咨询中进一步了解。</p>
+      </div>
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>如何确认自己进入了魔丽舞社官方页面？</summary>
+          <div class="faq-body">官方页面会完整展示品牌名称、课程体系、导师介绍、门店信息与统一的预约表单，所有报名流程都在站内完成，不会引导至来源不明的个人账号收款。</div>
+        </details>
+        <details class="faq">
+          <summary>零基础学员适合从哪门课开始？</summary>
+          <div class="faq-body">建议优先选择爵士舞零基础入门班或 Hip-Hop 节奏基础班。这些课程以身体分离、律动和基本步型为主，强度可控，能先建立对音乐和动作的熟悉感。</div>
+        </details>
+        <details class="faq">
+          <summary>课程可以补课或转班吗？</summary>
+          <div class="faq-body">支持在课时有效期内申请补课，具体可补班次以门店当周安排为准。转班需在课程开始前提出，差价按实际课程费用结算，规则在报名页面均有说明。</div>
+        </details>
+        <details class="faq">
+          <summary>少儿课程对年龄和训练强度有要求吗？</summary>
+          <div class="faq-body">少儿启蒙班面向 6 至 10 岁儿童，以节奏游戏、基础律动与简单组合为主，不安排高强度力量训练，每节课包含热身与放松环节。</div>
+        </details>
+        <details class="faq">
+          <summary>预约试听后多久会收到回复？</summary>
+          <div class="faq-body">工作时间内提交的预约通常在 24 小时内由课程顾问联系确认班次，节假日可能略有延后，你也可以直接在课程页面收藏后再次查询剩余名额。</div>
+        </details>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>魔丽舞社</h3>
+        <p>专注爵士、街舞与形体训练的舞蹈培训机构，通过官网入口提供课程查询、门店导航与在线预约服务。</p>
+        <p>关键词：魔丽舞社官网入口、魔丽舞社课程、魔丽舞社门店</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#intro">品牌简介</a></li>
+          <li><a href="#courses">课程中心</a></li>
+          <li><a href="#coaches">导师团队</a></li>
+          <li><a href="#stores">门店分布</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>课程服务</h3>
+        <ul>
+          <li><a href="#courses">爵士舞课程</a></li>
+          <li><a href="#courses">街舞课程</a></li>
+          <li><a href="#courses">形体塑形</a></li>
+          <li><a href="#courses">少儿启蒙</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与帮助</h3>
+        <ul>
+          <li><a href="#entry">在线预约</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#news">舞社动态</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 魔丽舞社 版权所有</span>
+      <span>内容更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="backTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var navToggle=document.getElementById('navToggle');
+  var mainNav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.setAttribute('aria-label',open?'收起导航菜单':'展开导航菜单');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click',function(){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    });
+  });
+
+  // Toast
+  var toast=document.getElementById('toast'),toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+
+  // 课程筛选 + 搜索
+  var grid=document.getElementById('courseGrid');
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.course-card'));
+  var chips=Array.prototype.slice.call(document.querySelectorAll('#filters .chip'));
+  var searchInput=document.getElementById('courseSearch');
+  var emptyNote=document.getElementById('emptyNote');
+  var activeFilter='all';
+
+  function applyFilter(){
+    var q=(searchInput.value||'').trim().toLowerCase();
+    var shown=0;
+    cards.forEach(function(card){
+      var tags=card.getAttribute('data-tags')||'';
+      var text=(card.querySelector('h3').textContent+' '+card.querySelector('p').textContent+' '+tags).toLowerCase();
+      var tagOk=(activeFilter==='all')||tags.indexOf(activeFilter)>-1;
+      var textOk=!q||text.indexOf(q)>-1;
+      var visible=tagOk&&textOk;
+      card.style.display=visible?'':'none';
+      if(visible)shown++;
+    });
+    emptyNote.style.display=shown?'none':'block';
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      activeFilter=chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchBtn').addEventListener('click',function(){
+    applyFilter();
+    showToast('已按“'+(searchInput.value.trim()||'全部')+'”筛选课程');
+  });
+  searchInput.addEventListener('input',applyFilter);
+  searchInput.addEventListener('keydown',function(e){
+    if(e.key==='Enter'){e.preventDefault();applyFilter();}
+  });
+
+  // 点赞与收藏
+  grid.addEventListener('click',function(e){
+    var likeBtn=e.target.closest('.like');
+    if(likeBtn){
+      var pressed=likeBtn.getAttribute('aria-pressed')==='true';
+      var numEl=likeBtn.querySelector('b');
+      var n=parseInt(numEl.textContent,10);
+      numEl.textContent=pressed?n-1:n+1;
+      likeBtn.setAttribute('aria-pressed',pressed?'false':'true');
+      likeBtn.innerHTML=(pressed?'♡ 点赞 ':'♥ 已赞 ')+'<b>'+numEl.textContent+'</b>';
+      if(!pressed)showToast('已点赞，感谢支持');
+      return;
+    }
+    var favBtn=e.target.closest('.fav');
+    if(favBtn){
+      var fp=favBtn.getAttribute('aria-pressed')==='true';
+      favBtn.setAttribute('aria-pressed',fp?'false':'true');
+      favBtn.textContent=fp?'☆ 收藏':'★ 已收藏';
+      showToast(fp?'已取消收藏':'已收藏该课程');
+    }
+  });
+
+  // 预约表单
+  var form=document.getElementById('entryForm');
+  var msg=document.getElementById('formMsg');
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    var phone=document.getElementById('phone').value.trim();
+    if(!/^1[3-9]\d{9}$/.test(phone)){
+      msg.textContent='请输入正确的 11 位手机号，方便顾问与您确认班次。';
+      return;
+    }
+    msg.textContent='预约申请已提交，课程顾问将在 24 小时内与您联系。';
+    showToast('预约申请提交成功');
+    form.reset();
+  });
+
+  // 回到顶部
+  var backTop=document.getElementById('backTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){backTop.classList.add('show');}
+    else{backTop.classList.remove('show');}
+  },{passive:true});
+  backTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
